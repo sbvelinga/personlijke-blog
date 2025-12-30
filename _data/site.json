@@ -1,0 +1,10 @@
+{
+  "title": "My Personal Blog",
+  "url": "https://username.github.io/personlijke-blog/",
+  "author": {
+    "name": "Your Name",
+    "email": "your.email@example.com"
+  },
+  "description": "A minimal, privacy-focused static blog powered by Eleventy",
+  "lang": "en"
+}
